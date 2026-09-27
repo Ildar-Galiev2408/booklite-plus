@@ -1,0 +1,35 @@
+# CMake / build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# IDE / editor metadata
+.idea/
+.vscode/
+*.iml
+
+# Compiled artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Runtime output
+book_events.csv
+
+# OS noise
+.DS_Store
+Thumbs.db
